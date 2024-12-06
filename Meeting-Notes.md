@@ -24,3 +24,25 @@
 - Oversampling of phishing etc, but keep in mind when we test on real data it's actually gonna be skewed
 
 —> Can we have a prototype by next week? youssef mentions midterms - we agree to drop next week's meeting and meet again with the prototype two weeks from now.
+
+## Meeting Canceled - Client changed
+
+will put more meeting notes here when there is a meeting
+
+## **Meeting with TA:**
+
+- We discuss where we are at with project
+- We are asked if we have any questions etc…
+- We must have consistent code pushes to our GitHub
+- TA asks to be added to our documentation, project management etc.
+- We specify that we are using Notion and not github issues etc..
+
+## March 14th:
+
+- We talk about implementing a chrome extension
+- The extension will help the user decide if an email is of phishing or non phishing
+- The extensions backend will communicate with our hosted server with the ML model
+- Project is advancing well overall
+- Model is improving and we can more success detecting phishing or non phishing emails
+- We start crafting a time line of what must be done by what timeline
+- We also discuss the presentation and what must be on it, when we will start working on it etc…
