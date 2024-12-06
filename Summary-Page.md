@@ -3,10 +3,10 @@
 ## Team Contributions and Time Spent: (Issues opened and coding on a rolling basis throughout the semester)
 | Member       | Contributions                                       | Time Spent |
 |--------------|-----------------------------------------------------|------------|
-| **Youssef Chouay** | Model fine-tuning, metrics reporting| 1-4 months  |
-| **Ayman Ben-naceur** | API architecture, Deployment (Docker, Nginx, SSL), Postman testing| 1-4 months|
-| **Tawfiq Abubaker** | Phishing endpoints, Deployment (Docker, Nginx, SSL), Postman testing| 1-4 months|
-| **Marouane Bouzzit** | Frontend extension, bug fixes, documentation alignment | 1-4 months|
+| **Youssef Chouay** | Model fine-tuning, metrics reporting| 8 months  |
+| **Ayman Ben-naceur** | API architecture, Deployment (Docker, Nginx, SSL), Postman testing| 8 months|
+| **Tawfiq Abubaker** | Phishing endpoints, Deployment (Docker, Nginx, SSL), Postman testing| 8 months|
+| **Marouane Bouzzit** | Frontend extension, bug fixes, documentation alignment | 8 months|
 
 ## Work Completed
 - RESTful API with phishing detection models (OpenAI, local, RoBERTa, DistilBert).
