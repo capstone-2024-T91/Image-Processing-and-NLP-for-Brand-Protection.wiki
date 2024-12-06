@@ -3,8 +3,7 @@
 Welcome to the **Image Processing and NLP for Brand Protection** project wiki! Below is the organized index to navigate through our project resources and documentation:
 
 ### 📄 Project Documentation
-- [Project Overview](https://github.com/capstone-2024-T91/Image-Processing-and-NLP-for-Brand-Protection/wiki/Project-Overview)  
-  A high-level summary of the project's objectives, goals, and scope.
+- [Project Overview](https://github.com/capstone-2024-T91/Image-Processing-and-NLP-for-Brand-Protection/wiki/Project-Overview)  A high-level summary of the project's objectives, goals, and scope.
 
 - [Initial Project Information](https://github.com/capstone-2024-T91/Image-Processing-and-NLP-for-Brand-Protection/wiki/Initial-project-information)
   Details about the project's inception, initial requirements, and ideas.
