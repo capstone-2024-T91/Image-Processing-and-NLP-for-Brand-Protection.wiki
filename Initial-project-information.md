@@ -8,5 +8,6 @@ Team 30:
 - Ayman Ben-Naceur
 - Youssef Chouay
 
-Customer Name: Fateme Ghadami <br/> -> Miguel Garzon
+Customer Name: Fateme Ghadami -> Miguel Garzon <br/>
+
 Customer email: fateme.ghadami@bell.ca -> mgarzon@uottawa.ca
