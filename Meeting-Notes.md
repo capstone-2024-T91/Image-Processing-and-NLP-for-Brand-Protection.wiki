@@ -58,7 +58,7 @@
   - TA said everything is good and we should continue wiht our testing framework
 
 ---
-## November 20th: **Team Progress Meeting**
+## November 27th: **Team Progress Meeting**
 - **Project Update**:
   - Shared progress with prof
   - Discussed adding accuracy measure to each return of the model
