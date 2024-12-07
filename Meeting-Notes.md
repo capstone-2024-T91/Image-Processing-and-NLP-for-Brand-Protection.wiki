@@ -44,3 +44,26 @@
   - Discussed presentation content and planned start date for preparation.
 
 ---
+## September 30th: **Team Progress Meeting**
+- **Project Update**:
+  - Discussed implementing a **Outlook extension** in addition to the chrome extension already made:
+  - We will start working on NLP models and not just normal ML models
+  - Talked about using LLMs aswell
+
+--- 
+## **Meeting with TA**:
+- **Project Update**:
+  - Discussed testing of different components
+  - Talked about adding more unit tests to the nodel and UI to make sure everything works
+  - TA said everything is good and we should continue wiht our testing framework
+
+---
+## November 20th: **Team Progress Meeting**
+- **Project Update**:
+  - Shared progress with prof
+  - Discussed adding accuracy measure to each return of the model
+  - Talked about our server and where it should be hosted
+  - Talked about fine tuning the model with user feedback, but that comes with saving the email for our model to use, which might create some legal issues.
+  - Cleared up what the final presentation should look like and what we would be graded on
+  - Talked about adding diagnostics for more data about how the model functions
+
